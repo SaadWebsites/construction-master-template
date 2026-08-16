@@ -1,0 +1,3 @@
+module.exports=[88547,a=>{"use strict";var b=a.i(87924),c=a.i(62371),d=a.i(45113);a.s(["RevealWords",0,function({text:a,className:e,delay:f=0,step:g=80}){let{ref:h,inView:i}=(0,c.useInView)(),j=a.split(" ");return(0,b.jsx)("span",{ref:h,"data-reveal-words":!0,className:(0,d.cn)("block",i&&"is-in",e),"aria-label":a,children:j.map((a,c)=>(0,b.jsx)("span",{className:"reveal-word","aria-hidden":"true",children:(0,b.jsxs)("span",{className:"reveal-word-inner",style:{transitionDelay:`${f+c*g}ms`},children:[a,c<j.length-1?" ":null]})},c))})}])}];
+
+//# sourceMappingURL=src_components_RevealWords_tsx_1lu0ndo._.js.map
